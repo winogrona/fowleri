@@ -8,7 +8,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"winogrona.cc/fowleri/atomicfloat"
+	"github.com/winogrona/fowleri/atomicfloat"
 )
 
 const (

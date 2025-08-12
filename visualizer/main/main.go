@@ -9,7 +9,7 @@ import (
 	"github.com/hajimehoshi/ebiten/v2"
 	"github.com/hajimehoshi/ebiten/v2/ebitenutil"
 	"github.com/hajimehoshi/ebiten/v2/vector"
-	"winogrona.cc/fowleri/neurons"
+	"github.com/winogrona/fowleri/neurons"
 )
 
 type Game struct {
